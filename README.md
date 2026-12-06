@@ -42,13 +42,17 @@ used-car-price-prediction
 
 실행 방법
 
-Repository 다운로드
+1. Repository를 다운로드한다.
 
-Google Colab 실행
+2. Google Colab을 실행한다.
 
-used_car_prediction.ipynb 업로드
+3. used_car_price_prediction.ipynb 파일을 연다.
 
-모든 셀을 순서대로 실행
+4. used_cars.csv 파일을 Colab 작업 폴더에 업로드한다.
+
+5. 모든 셀을 순서대로 실행한다.
+
+6. 중고차 가격 예측 결과와 모델 성능을 확인한다
 
 결측치 처리 방법
 
